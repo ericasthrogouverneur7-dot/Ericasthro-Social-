@@ -1,0 +1,349 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b12">
+<title>ERICASTHRO SOCIAL</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080b12;
+  color: #ffffff;
+}
+
+header {
+  background: #101521;
+  padding: 18px;
+  border-bottom: 1px solid #252d3b;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 23px;
+  font-weight: bold;
+  color: #d8b45a;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  color: #a6adba;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.conteneur {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 5px;
+  background: #101521;
+  border-bottom: 1px solid #252d3b;
+}
+
+.navigation a {
+  color: white;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.navigation a:first-child {
+  color: #e5bd63;
+}
+
+h2 {
+  font-size: 19px;
+  margin: 15px 0;
+}
+
+.carte {
+  background: #121a28;
+  border: 1px solid #263246;
+  border-radius: 14px;
+  padding: 15px;
+  margin-bottom: 16px;
+}
+
+.profil {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.avatar {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #d8b45a;
+  color: #111827;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.nom {
+  font-weight: bold;
+}
+
+.date {
+  color: #8993a5;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.publication {
+  line-height: 1.6;
+  color: #e4e8ef;
+  margin-bottom: 13px;
+}
+
+.actions {
+  display: flex;
+  gap: 18px;
+  border-top: 1px solid #293346;
+  padding-top: 13px;
+}
+
+.actions button {
+  background: none;
+  border: none;
+  color: #c2c9d5;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.actions button:hover {
+  color: #e5bd63;
+}
+
+textarea {
+  width: 100%;
+  min-height: 90px;
+  background: #0b111c;
+  border: 1px solid #344155;
+  border-radius: 10px;
+  padding: 12px;
+  color: white;
+  font-size: 15px;
+  resize: vertical;
+}
+
+.bouton {
+  background: #d8b45a;
+  color: #101521;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 17px;
+  font-weight: bold;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.bas {
+  text-align: center;
+  color: #788397;
+  font-size: 12px;
+  padding: 25px 10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">ERICASTHRO SOCIAL</div>
+  <div class="slogan">Connectons le monde, partageons nos histoires.</div>
+</header>
+
+<nav class="navigation">
+  <a href="#accueil">Accueil</a>
+  <a href="#publications">Publications</a>
+  <a href="#profil">Profil</a>
+  <a href="#messages">Messages</a>
+</nav>
+
+<main class="conteneur">
+
+  <section id="accueil">
+    <h2>Bienvenue sur ERICASTHRO SOCIAL 🌍</h2>
+    <p style="color:#a6adba; margin-bottom:18px;">
+      Le monde entier à portée de main.
+    </p>
+  </section>
+
+  <section class="carte">
+    <h2>Créer une publication</h2>
+    <textarea id="textePublication"
+      placeholder="Quoi de neuf aujourd'hui ?"></textarea>
+    <button class="bouton" onclick="publier()">
+      Publier
+    </button>
+  </section>
+
+  <section id="publications">
+    <h2>Fil d'actualité</h2>
+
+    <div id="listePublications">
+
+      <article class="carte">
+        <div class="profil">
+          <div class="avatar">E</div>
+          <div>
+            <div class="nom">ERICASTHRO</div>
+            <div class="date">Publication officielle</div>
+          </div>
+        </div>
+
+        <p class="publication">
+          Bienvenue dans une nouvelle génération de réseaux sociaux.
+          ERICASTHRO SOCIAL est une plateforme pour connecter
+          les personnes du monde entier. 🌍
+        </p>
+
+        <div class="actions">
+          <button onclick="aimer(this)">♡ J'aime (0)</button>
+          <button onclick="commenter()">💬 Commenter</button>
+          <button onclick="partager()">↗ Partager</button>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="profil">
+    <h2>Mon profil</h2>
+    <div class="carte">
+      <div class="profil">
+        <div class="avatar">E</div>
+        <div>
+          <div class="nom">Visiteur</div>
+          <div class="date">Membre d'ERICASTHRO SOCIAL</div>
+        </div>
+      </div>
+      <p style="color:#a6adba;">
+        Ton espace personnel arrive bientôt.
+      </p>
+    </div>
+  </section>
+
+  <section id="messages">
+    <h2>Messages</h2>
+    <div class="carte">
+      <p style="color:#a6adba;">
+        La messagerie privée sera bientôt disponible.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bas">
+  © 2026 ERICASTHRO SOCIAL<br>
+  Tous droits réservés.
+</footer>
+
+<script>
+function publier() {
+  const zone = document.getElementById("textePublication");
+  const texte = zone.value.trim();
+
+  if (!texte) {
+    alert("Écris une publication avant de publier.");
+    return;
+  }
+
+  const carte = document.createElement("article");
+  carte.className = "carte";
+
+  const profil = document.createElement("div");
+  profil.className = "profil";
+
+  const avatar = document.createElement("div");
+  avatar.className = "avatar";
+  avatar.textContent = "V";
+
+  const informations = document.createElement("div");
+  const nom = document.createElement("div");
+  nom.className = "nom";
+  nom.textContent = "Visiteur";
+
+  const date = document.createElement("div");
+  date.className = "date";
+  date.textContent = "À l'instant";
+
+  informations.append(nom, date);
+  profil.append(avatar, informations);
+
+  const contenu = document.createElement("p");
+  contenu.className = "publication";
+  contenu.textContent = texte;
+
+  const actions = document.createElement("div");
+  actions.className = "actions";
+  actions.innerHTML =
+    '<button onclick="aimer(this)">♡ J’aime (0)</button>' +
+    '<button onclick="commenter()">💬 Commenter</button>' +
+    '<button onclick="partager()">↗ Partager</button>';
+
+  carte.append(profil, contenu, actions);
+
+  const liste = document.getElementById("listePublications");
+  liste.prepend(carte);
+
+  zone.value = "";
+  alert("Ta publication a été ajoutée !");
+}
+
+function aimer(bouton) {
+  let nombre = Number(
+    bouton.textContent.match(/\d+/)?.[0] || 0
+  );
+
+  if (bouton.dataset.aime === "oui") {
+    nombre--;
+    bouton.dataset.aime = "non";
+    bouton.textContent = "♡ J'aime (" + nombre + ")";
+  } else {
+    nombre++;
+    bouton.dataset.aime = "oui";
+    bouton.textContent = "♥ J'aime (" + nombre + ")";
+  }
+}
+
+function commenter() {
+  alert("Les commentaires seront disponibles dans une prochaine version.");
+}
+
+function partager() {
+  if (navigator.share) {
+    navigator.share({
+      title: "ERICASTHRO SOCIAL",
+      text: "Découvre ERICASTHRO SOCIAL !",
+      url: window.location.href
+    });
+  } else {
+    alert("Partage cette page avec tes amis !");
+  }
+}
+</script>
+
+</body>
+</html>
